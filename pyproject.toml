@@ -1,0 +1,14 @@
+[project]
+name = "simpleo3"
+version = "0.1.0"
+requires-python = "==3.13.*"
+dependencies = [
+    "accelerate>=1.12.0",
+    "numpy>=2.3.5",
+    "pillow>=12.0.0",
+    "qwen-vl-utils>=0.0.14",
+    "rich>=14.2.0",
+    "torch>=2.9.1",
+    "torchvision>=0.24.1",
+    "transformers>=4.57.3",
+]
